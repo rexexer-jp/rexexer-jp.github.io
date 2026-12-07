@@ -1,3 +1,7 @@
+---
+permalink: /CREDITS.html
+---
+
 # クレジット(CREDITS)
 
 ## 作品
