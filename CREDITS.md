@@ -18,7 +18,7 @@ permalink: /CREDITS.html
 
 - Generated with PixAI and ChatGPT (OpenAI).
 - PixAI Models: Tsubaki.2, VXP_2.3 Experimental.
-- LoRAs: ModelBoosterXL, Perfect Hands SDXL, Raita Style | Pony.
+- LoRAs: ModelBoosterXL, Perfect Hands SDXL, Raita Style \| Pony.
 
 ## Animated Game Sprites
 
