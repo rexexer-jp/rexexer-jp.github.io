@@ -1,0 +1,31 @@
+theme: jekyll-theme-slate
+lang: ja
+
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+
+readme_index:
+  enabled: false
+
+defaults:
+  - scope:
+      path: "README.md"
+    values:
+      layout: default
+      title: README
+      permalink: /README.html
+
+  - scope:
+      path: "ASSET_LICENSE.md"
+    values:
+      layout: default
+      title: Asset License
+      permalink: /ASSET_LICENSE.html
+
+  - scope:
+      path: "CREDITS.md"
+    values:
+      layout: default
+      title: Credits
+      permalink: /CREDITS.html
