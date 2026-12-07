@@ -14,7 +14,7 @@ permalink: /ASSET_LICENSE.html
 素材は、本作品(個人が趣味として開発している非商用のゲーム)の中で使うためだけに用意したものです。
 
 - 本作品は無料で遊べます。広告・課金・販売・寄付などによる収益化はしていません。
-- 公開は GitHub Pages(https://rexexer-jp.github.io/)での非商用の公開です。
+- 公開は GitHub Pages(<https://rexexer-jp.github.io/>)での非商用の公開です。
 
 ## 2. 生成 AI で作った素材
 
@@ -23,7 +23,7 @@ permalink: /ASSET_LICENSE.html
 | 素材 | サービス | プラン・モデル |
 |---|---|---|
 | 音楽(タイトル・マップ・戦闘・終了時ほか) | Suno | 無料プラン(Basic) |
-| イラスト(クリーチャー・スペルのカード、背景ほか) | PixAI | 無料プラン。ベースモデル Tsubaki.2、VXP_2.3 Experimental。LoRA ModelBoosterXL、Perfect Hands SDXL、Raita Style \| Pony |
+| イラスト(クリーチャー・スペルのカード、背景ほか) | PixAI | 無料プラン。ベースモデル Tsubaki.2、VXP_2.3 Experimental。LoRA ModelBoosterXL、Perfect Hands SDXL、Background Enhancer [SDXL] |
 | イラスト・ドット絵・駒のアニメーション GIF | ChatGPT(OpenAI) | — |
 
 PixAI で作ったイラストを ChatGPT でドット絵やアニメーション GIF に加工したものもあります。
@@ -33,7 +33,7 @@ PixAI で作ったイラストを ChatGPT でドット絵やアニメーショ�
 素材には、作ったサービス・モデル・LoRA のそれぞれの利用規約と利用条件が適用されます。複数を組み合わせて作った素材には、それらすべてが適用されます。いちばん厳しい制限を守ります。
 
 - **Suno(無料プラン)**: 無料プランで作った曲は、個人的で非商用の利用に限られます(Suno 利用規約、2026年9月3日発効)。商用での利用はできません。誰でも遊べる形でゲームに組み込んで公開することが、どこまで認められているかは、利用規約に具体的な記載がありません。
-- **PixAI**: 使ったモデル・LoRA ごとに条件が違います。Raita Style \| Pony は、生成画像の商用利用が許可されていません(モデルの権限の設定で確認)。そのほかのモデル・LoRA も、非商用での利用を前提にしています。
+- **PixAI**: 使ったモデル・LoRA ごとに条件が違います。モデル・LoRA は、非商用での利用を前提にしています。
 - **ChatGPT(OpenAI)**: 利用規約では、法律で認められる範囲で、生成物の権利は利用者に譲渡されます。ただし、PixAI のイラストを加工したものには、元のイラストの条件がそのまま残ります。
 
 公式の利用規約:

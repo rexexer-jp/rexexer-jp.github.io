@@ -28,7 +28,7 @@ permalink: /README.html
 - イラスト: PixAI、ChatGPT(OpenAI)
 - アニメーション GIF(駒): ChatGPT(OpenAI)。一部は PixAI のイラストをもとに加工
 - PixAI のモデル: Tsubaki.2、VXP_2.3 Experimental
-- LoRA: ModelBoosterXL、Perfect Hands SDXL、Raita Style \| Pony
+- LoRA: ModelBoosterXL、Perfect Hands SDXL、Background Enhancer [SDXL]
 
 各素材には、使ったサービス・モデル・LoRA の利用規約と利用条件が適用されます。
 
