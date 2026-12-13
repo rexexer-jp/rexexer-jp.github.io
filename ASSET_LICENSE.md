@@ -23,23 +23,23 @@ permalink: /ASSET_LICENSE.html
 | 素材 | サービス | プラン・モデル |
 |---|---|---|
 | 音楽(タイトル・マップ・戦闘・終了時ほか) | Suno | 無料プラン(Basic) |
-| イラスト(クリーチャー・スペルのカード、背景ほか) | PixAI | 無料プラン。ベースモデル Tsubaki.2、VXP_2.3 Experimental。LoRA ModelBoosterXL、Perfect Hands SDXL、Background Enhancer [SDXL] |
-| イラスト・ドット絵・駒のアニメーション GIF | ChatGPT(OpenAI) | — |
+| イラスト(クリーチャー・スペルのカード、背景ほか) | PixAI | 無料プラン。ベースモデル Tsubaki.2、Tsubaki.3。LoRA Perfect Hands SDXL、Background Enhancer [SDXL] |
+| ドット絵・駒・アバターのアニメーション GIF | ChatGPT(OpenAI) | ChatGPT Plus |
 
-PixAI で作ったイラストを ChatGPT でドット絵やアニメーション GIF に加工したものもあります。
+ドット絵とアニメーション GIF は、PixAI で作ったイラストに描かれたクリーチャーをもとに、ChatGPT で新しく描き起こしたものです。イラストそのものを加工したものではありません。
 
 ## 3. 各素材に適用される条件
 
 素材には、作ったサービス・モデル・LoRA のそれぞれの利用規約と利用条件が適用されます。複数を組み合わせて作った素材には、それらすべてが適用されます。いちばん厳しい制限を守ります。
 
 - **Suno(無料プラン)**: 無料プランで作った曲は、個人的で非商用の利用に限られます(Suno 利用規約、2026年9月3日発効)。商用での利用はできません。誰でも遊べる形でゲームに組み込んで公開することが、どこまで認められているかは、利用規約に具体的な記載がありません。
-- **PixAI**: 使ったモデル・LoRA ごとに条件が違います。モデル・LoRA は、非商用での利用を前提にしています。
-- **ChatGPT(OpenAI)**: 利用規約では、法律で認められる範囲で、生成物の権利は利用者に譲渡されます。ただし、PixAI のイラストを加工したものには、元のイラストの条件がそのまま残ります。
+- **PixAI**: 使ったモデル・LoRA ごとに条件が違います。ベースモデル Tsubaki.2・Tsubaki.3(PixAI Official)は、モデルの権限の設定で生成した画像の共有と商用利用が許可されています(2026-12-08 に確認。PixAI の利用規約も適用されます)。モデル・LoRA は、非商用での利用を前提にしています。
+- **ChatGPT(OpenAI)**: 利用規約では、法律で認められる範囲で、生成物の権利は利用者に譲渡されます。ただし、PixAI のイラストをもとに描き起こしたものは、元のイラストの条件も考えに入れて、非商用の素材として扱います。
 
 公式の利用規約:
-- Suno: https://suno.com/terms
-- PixAI: https://pixai.art/terms
-- OpenAI: https://openai.com/ja-JP/policies/terms-of-use/
+- Suno: <https://suno.com/terms>
+- PixAI: <https://pixai.art/terms>
+- OpenAI: <https://openai.com/ja-JP/policies/terms-of-use/>
 
 ## 4. 素材を使いたい方へ
 

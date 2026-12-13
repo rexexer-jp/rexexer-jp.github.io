@@ -7,7 +7,7 @@ permalink: /CREDITS.html
 ## 作品
 
 - レクスエクサ(REXEXER)© 2026 waka & Claude (Anthropic)
-- 公式: https://rexexer-jp.github.io/
+- 公式: <https://rexexer-jp.github.io/>
 
 ## Music
 
@@ -16,14 +16,14 @@ permalink: /CREDITS.html
 
 ## Illustrations
 
-- Generated with PixAI and ChatGPT (OpenAI).
-- PixAI Models: Tsubaki.2, VXP_2.3 Experimental.
-- LoRAs: ModelBoosterXL, Perfect Hands SDXL, Background Enhancer [SDXL].
+- Generated with PixAI.
+- PixAI Models: Tsubaki.2, Tsubaki.3.
+- LoRAs: Perfect Hands SDXL, Background Enhancer [SDXL].
 
-## Animated Game Sprites
+## Animated Game Sprites (creature pieces and avatars)
 
-- Generated and processed with ChatGPT (OpenAI).
-- Some sprites are based on illustrations generated with PixAI.
+- Generated with ChatGPT (OpenAI, ChatGPT Plus).
+- Some sprites are newly drawn from the creatures in illustrations generated with PixAI (not edits of the illustrations).
 
 ## Libraries
 

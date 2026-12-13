@@ -6,7 +6,7 @@ permalink: /README.html
 
 2〜4人で遊ぶ、ブラウザのオンライン対戦ファンタジーボードゲームです。
 
-- 公式: https://rexexer-jp.github.io/ (公式の場所はここだけです。ほかの場所で開くと、画面の上に「公式の配布ではありません」と出ます)
+- 公式: <https://rexexer-jp.github.io/> (公式の場所はここだけです。ほかの場所で開くと、画面の上に「公式の配布ではありません」と出ます)
 
 ## 本作品について
 
@@ -25,10 +25,10 @@ permalink: /README.html
 ゲームの中の音楽、イラスト、アニメーション GIF などの一部には、生成 AI を使って作った素材を使っています。
 
 - 音楽: Suno AI(無料プラン)
-- イラスト: PixAI、ChatGPT(OpenAI)
-- アニメーション GIF(駒): ChatGPT(OpenAI)。一部は PixAI のイラストをもとに加工
-- PixAI のモデル: Tsubaki.2、VXP_2.3 Experimental
-- LoRA: ModelBoosterXL、Perfect Hands SDXL、Background Enhancer [SDXL]
+- イラスト: PixAI
+- アニメーション GIF(駒・アバター): ChatGPT(OpenAI・ChatGPT Plus)。一部は PixAI のイラストに描かれたクリーチャーをもとに、新しく描き起こしたもの
+- PixAI のモデル: Tsubaki.2、Tsubaki.3
+- LoRA: Perfect Hands SDXL、Background Enhancer [SDXL]
 
 各素材には、使ったサービス・モデル・LoRA の利用規約と利用条件が適用されます。
 
