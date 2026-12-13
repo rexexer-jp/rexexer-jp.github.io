@@ -39,4 +39,9 @@ KARUDO_IMAGES("fire", {
     "f_wisp": { "main": "f_wisp_main.webp", "brd": "figure/f_wisp_256x256.gif"  },//墳墓の燐霊
     "f_sown": { "main": "f_sown_main.webp", "brd": "figure/f_sown_256x256.gif" },//撒かれた者
     "f_flameking": { "main": "f_flameking_main.webp", "brd": "figure/f_flameking_256x256.gif" },//炎冠の王
+    "f_naginata": { "main": "f_naginata_main.webp", "brd": "figure/f_naginata_256x256.gif" },//火輪の薙刀使い
+    "f_firerat": { "main": "f_firerat_main.webp", "brd": "figure/f_firerat_256x256.gif" },//炎毛の火鼠
+    "f_emberape": { "main": "f_emberape_main.webp", "brd": "figure/f_emberape_256x256.gif" },//熾火の大猿
+    "f_lamia": { "main": "f_lamia_main.webp", "brd": "figure/f_lamia_256x256.gif" },//炎鱗の蛇女    
+    "f_wildhorse": { "main": "f_wildhorse_main.webp", "brd": "figure/f_wildhorse_256x256.gif" },//炎鬣の野馬
 });

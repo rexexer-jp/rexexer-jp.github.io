@@ -12,4 +12,6 @@ KARUDO_IMAGES("multi", {
     "d_wings" : { "main" : "d_wings_main.webp", "brd" : "figure/d_wings_256x256.gif" },//焔風の双翼
     "d_mudsnake" : { "main" : "d_mudsnake_main.webp", "brd" : "figure/d_mudsnake_256x256.gif" },//滝壺の岩鬼
     "d_sphinx" : { "main" : "d_sphinx_main.webp", "brd" : "figure/d_sphinx_256x256.gif" },//岩嶺の嵐獣
+    "d_mermaid": { "main": "d_mermaid_main.webp", "brd" : "figure/d_mermaid_256x256.gif" },//潮風の人魚
+    "d_forgekeeper": { "main": "d_forgekeeper_main.webp", "brd" : "figure/d_forgekeeper_256x256.gif" },//岩鉄の炉守
 });

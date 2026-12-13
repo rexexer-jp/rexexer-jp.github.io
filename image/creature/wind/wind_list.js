@@ -37,4 +37,9 @@ KARUDO_IMAGES("wind", {
     "a_monk": { "main": "a_monk_main.webp", "brd": "figure/a_monk_256x256.gif" },//風跳びの拳聖
     "a_antlion": { "main": "a_antlion_main.webp", "brd": "figure/a_antlion_256x256.gif" },//還り来る詩人
     "a_stormking": { "main": "a_stormking_main.webp", "brd": "figure/a_stormking_256x256.gif" },//嵐冠の王
+    "a_harpy": { "main": "a_harpy_main.webp", "brd" : "figure/a_harpy_256x256.gif" },//鉤爪の翼女
+    "a_griffin": { "main": "a_griffin_main.webp", "brd" : "figure/a_griffin_256x256.gif" },//雲裂きの鷲獅子
+    "a_locust": { "main": "a_locust_main.webp", "brd" : "figure/a_locust_256x256.gif",h:80 },//羽ばたきの大蝗
+    "a_leopard": { "main": "a_leopard_main.webp", "brd" : "figure/a_leopard_256x256.gif" },//雲間の大豹
+    "a_shocker": { "main": "a_shocker_main.webp", "brd" : "figure/a_shocker_256x256.gif" },//電撃使い
 });

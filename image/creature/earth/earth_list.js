@@ -37,4 +37,9 @@ KARUDO_IMAGES("earth", {
     "e_vampire": { "main": "e_vampire_main.webp", "brd": "figure/e_vampire_256x256.gif" },//紅月の夜伯
     "e_dwarf": { "main": "e_dwarf_main.webp", "brd": "figure/e_dwarf_256x256.gif" },//地下蔵の小人
     "e_rockking": { "main": "e_rockking_main.webp", "brd": "figure/e_rockking_256x256.gif" },//岩冠の王
+    "e_scarecrow": { "main": "e_scarecrow_main.webp", "brd": "figure/e_scarecrow_256x256.gif" },//畑守りの案山子
+    "e_cleric": { "main": "e_cleric_main.webp", "brd": "figure/e_cleric_256x256.gif" },//鎚矛の僧兵
+    "e_deku": { "main": "e_deku_main.webp", "brd": "figure/e_deku_256x256.gif" },//踊る木偶
+    "e_silvercoin": { "main": "e_silvercoin_main.webp", "brd" : "figure/e_silvercoin_256x256.gif", h:40 },//銀色の硬貨
+    "e_carbuncle": { "main": "e_carbuncle_main.webp", "brd" : "figure/e_carbuncle_256x256.gif",h:80 },//星珠の霊獣
 });

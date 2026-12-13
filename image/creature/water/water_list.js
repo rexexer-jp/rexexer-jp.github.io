@@ -37,4 +37,9 @@ KARUDO_IMAGES("water", {
     "w_bogogre": { "main": "w_bogogre_main.webp", "brd": "figure/w_bogogre_256x256.gif"  },//弱者喰らいの沼鬼
     "w_orbdragon": { "main": "w_orbdragon_main.webp", "brd": "figure/w_orbdragon_256x256.gif"},//宝珠の水竜
     "w_tideking": { "main": "w_tideking_main.webp", "brd": "figure/w_tideking_256x256.gif" },//潮冠の王    
+    "w_trident": { "main": "w_trident_main.webp", "brd": "figure/w_trident_256x256.gif" },//三叉戟の海兵
+    "w_diver": { "main": "w_diver_main.webp", "brd": "figure/w_diver_256x256.gif" },//真鍮兜の潜水士
+    "w_hippo": { "main": "w_hippo_main.webp", "brd": "figure/w_hippo_256x256.gif" },//大顎の河馬
+    "w_eel": { "main": "w_eel_main.webp", "brd": "figure/w_eel_256x256.gif" },//電撃の大鰻
+    "w_tiger": { "main": "w_tiger_main.webp", "brd": "figure/w_tiger_256x256.gif" },//水紋の大虎
 });
