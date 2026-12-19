@@ -15,10 +15,10 @@ KARUDO_IMAGES("fire", {
     "f_ember" : { "main" : "f_ember_main.webp", "brd" : "figure/f_ember_256x256.gif" },//熾火の兵
     "f_ascetic" : { "main" : "f_ascetic_main.webp" ,"brd" : "figure/f_ascetic_256x256.gif" },//灰燼の修験者
     "f_seal" : { "main" : "f_seal_main.webp","brd" : "figure/f_seal_256x256.gif" },//地焼きの戦鬼
-    "f_lion" : { "main" : "f_lion_main.webp", "brd" : "figure/f_lion_256x256.gif" },//赫灼の獅子
+    "f_lion" : { "main" : "f_lion_main.webp", "brd" : "figure/f_lion_256x256.gif", "bottom" : 20 },//赫灼の獅子
     "f_dancer" : { "main" : "f_dancer_main.webp", "brd" : "figure/f_dancer_256x256.gif" },//陽炎の踊り子
     "f_bard" : { "main" : "f_bard_main.webp", "brd" : "figure/f_bard_256x256.gif" },//流浪の吟遊詩人
-    "f_imp" : { "main" : "f_imp_main.webp","brd" : "figure/f_imp_256x256.gif" },//ホムラ小鬼    
+    "f_imp" : { "main" : "f_imp_main.webp","brd" : "figure/f_imp_256x256.gif", "h" : 80 },//ホムラ小鬼    
     "f_djinn" : { "main" : "f_djinn_main.webp", "brd" : "figure/f_djinn_256x256.gif" },//劫火の魔神
     "f_smith" : { "main" : "f_smith_main.webp", "brd" : "figure/f_smith_256x256.gif" },//槌音の鍛冶屋
     "f_executioner" : { "main" : "f_executioner_main.webp", "brd" : "figure/f_executioner_256x256.gif" },//業火の処刑人
@@ -32,7 +32,7 @@ KARUDO_IMAGES("fire", {
     "f_chick" : { "main" : "f_chick_main.webp", "brd" : "figure/f_chick_256x256.gif" },//不死鳥の雛
     "f_scorpion" : { "main" : "f_scorpion_main.webp", "brd" : "figure/f_scorpion_256x256.gif" },//緋色の蠍
     "f_hound" : { "main" : "f_hound_main.webp", "brd" : "figure/f_hound_256x256.gif" },//溶岩の猟犬
-    "f_sentinel" : { "main" : "f_sentinel_main.webp", "brd" : "figure/f_sentinel_256x256.gif" },//熔鉄の番兵
+    "f_sentinel" : { "main" : "f_sentinel_main.webp", "brd" : "figure/f_sentinel_256x256.gif", "h" : 110 },//熔鉄の番兵
     "f_egg" : { "main" : "f_egg_main.webp", "brd" : "figure/f_egg_256x256.gif",h:80 },//残り火の卵
     "f_pillarflame": { "main": "f_pillarflame_main.webp", "brd": "figure/f_pillarflame_256x256.gif" },//祠焦がしの火柱
     "f_bonepriest": { "main": "f_bonepriest_main.webp", "brd": "figure/f_bonepriest_256x256.gif" },//竜骨の祈祷師

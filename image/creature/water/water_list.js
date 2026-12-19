@@ -6,14 +6,15 @@
 //     "w_example2" : { "brd" : "figure/w_example2_brd.gif" }
 //   });
 // ファイル名は大文字と小文字を区別します(GitHub Pages など)。このファイルと同じフォルダに画像を置きます。
+//    "f_imp": { "main": "f_imp_main.webp", "brd": "f_imp_256x256.gif", "left": 50, "bottom": 30, "h": 120 },//ホムラ小鬼
 KARUDO_IMAGES("water", {
     "w_undine" : { "main" : "w_undine_main.webp", "brd" : "figure/w_undine_256x256.gif" },//泉守りの清き姫
     "w_maiden" : { "main" : "w_maiden_main.webp", "brd" : "figure/w_maiden_256x256.gif" },//潮騒の巫女
     "w_megalodon" : { "main" : "w_megalodon_main.webp", "brd" : "figure/w_megalodon_256x256.gif"  },//渇望の魔鮫
-    "w_crab" : { "main" : "w_crab_main.webp", "brd" : "figure/w_crab_256x256.gif" },//渦潮の大蟹
+    "w_crab" : { "main" : "w_crab_main.webp", "brd" : "figure/w_crab_256x256.gif", bottom: 20 },//渦潮の大蟹
     "w_phantom" : { "main" : "w_phantom_main.webp", "brd" : "figure/w_phantom_256x256.gif" },//泡沫の幻影
     "w_wave" : { "main" : "w_wave_main.webp","brd" : "figure/w_wave_256x256.gif" },//大波の精霊
-    "w_jelly" : { "main" : "w_jelly_main.webp","brd" : "figure/w_jelly_256x256.gif" },//珊瑚礁の海月
+    "w_jelly" : { "main" : "w_jelly_main.webp","brd" : "figure/w_jelly_256x256.gif", h:80 },//珊瑚礁の海月
     "w_kelpie" : { "main" : "w_kelpie_main.webp", "brd" : "figure/w_kelpie_256x256.gif" },//湖底の水馬
     "w_mirror" : { "main" : "w_mirror_main.webp", "brd" : "figure/w_mirror_256x256.gif" },//鏡面の亀
     "w_knight" : { "main" : "w_knight_main.webp", "brd" : "figure/w_knight_256x256.gif" },//水鏡の騎士

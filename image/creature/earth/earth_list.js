@@ -30,16 +30,16 @@ KARUDO_IMAGES("earth", {
     "e_lord" : { "main" : "e_lord_main.webp", "brd" : "figure/e_lord_256x256.gif" },//山脈の主
     "e_colossus" : { "main" : "e_colossus_main.webp", "brd" : "figure/e_colossus_256x256.gif" },//鉄巌の巨像
     "e_mole" : { "main" : "e_mole_main.webp", "brd" : "figure/e_mole_256x256.gif" },//地底の掘り手
-    "e_golem" : { "main" : "e_golem_main.webp", "brd" : "figure/e_golem_256x256.gif", h:110 },//土くれゴーレム
+    "e_golem" : { "main" : "e_golem_main.webp", "brd" : "figure/e_golem_256x256.gif", h:110, bottom:25 },//土くれゴーレム
     "e_mandrake" : { "main" : "e_mandrake_main.webp", "brd" : "figure/e_mandrake_256x256.gif" },//悲鳴草
     "e_darkelf" : { "main" : "e_darkelf_main.webp", "brd" : "figure/e_darkelf_256x256.gif" },//冥森の森人
     "e_coati": { "main": "e_coati_main.webp", "brd": "figure/e_coati_256x256.gif" },//群れなす縞尾熊
     "e_vampire": { "main": "e_vampire_main.webp", "brd": "figure/e_vampire_256x256.gif" },//紅月の夜伯
-    "e_dwarf": { "main": "e_dwarf_main.webp", "brd": "figure/e_dwarf_256x256.gif" },//地下蔵の小人
+    "e_dwarf": { "main": "e_dwarf_main.webp", "brd": "figure/e_dwarf_256x256.gif", h:90 },//地下蔵の小人
     "e_rockking": { "main": "e_rockking_main.webp", "brd": "figure/e_rockking_256x256.gif" },//岩冠の王
     "e_scarecrow": { "main": "e_scarecrow_main.webp", "brd": "figure/e_scarecrow_256x256.gif" },//畑守りの案山子
     "e_cleric": { "main": "e_cleric_main.webp", "brd": "figure/e_cleric_256x256.gif" },//鎚矛の僧兵
-    "e_deku": { "main": "e_deku_main.webp", "brd": "figure/e_deku_256x256.gif" },//踊る木偶
+    "e_deku": { "main": "e_deku_main.webp", "brd": "figure/e_deku_256x256.gif", h:80 },//踊る木偶
     "e_silvercoin": { "main": "e_silvercoin_main.webp", "brd" : "figure/e_silvercoin_256x256.gif", h:40 },//銀色の硬貨
     "e_carbuncle": { "main": "e_carbuncle_main.webp", "brd" : "figure/e_carbuncle_256x256.gif",h:80 },//星珠の霊獣
 });
