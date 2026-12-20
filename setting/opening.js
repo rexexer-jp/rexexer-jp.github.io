@@ -15,7 +15,7 @@ window.KARUDO_OPENING = {
   order: 'random',   // 'random': 全種類が一巡するまで同じものは出さず、毎回混ぜる / 'fixed': kinds(または下の一覧)の順
   scale: 1,          // 窓の大きさ(1 = 300×200px。0.3〜3)
   sepia: 0.8,        // セピアの強さ(0〜1)
-  keyLock: true, 
+  keyLock: false, 
 };
 
 //   breath       ブレス
