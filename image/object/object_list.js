@@ -8,5 +8,75 @@
 //   });
 // ファイル名は大文字と小文字を区別します(GitHub Pages など)。
 KARUDO_OBJECTS({
-    "crown": { "file": "crown128x128.png", "h": 100, "x": 0, "y": 10 }
+  crown: {
+    file: "crown128x128.png",
+    h: 100,
+    x: 0,
+    y: 10,
+  },
+  castle: {
+    file: "castle.webp",
+    h: 80,
+    bg: { snow: { file: "castle_snow.webp" } },
+  },
+  fort: {
+    file: "fort.webp",
+    bg: { snow: { file: "fort_snow.webp" } },
+  },
+  shrine: {
+    file: "shrine.webp",
+    bg: { snow: { file: "shrine_snow.webp" } },
+  },
+  shop: {
+    file: "shop.webp",
+    y:-10,
+    bg: { snow: { file: "shop_snow.webp" } },
+  },
+  cathedral: {
+    file: "cathedral.webp",
+    h: 95,
+    bg: { snow: { file: "cathedral_snow.webp" } },
+  },
+  fortune: {
+    file: "fortune.webp",
+    bg: { snow: { file: "fortune_snow.webp" } },
+  },
+  portal: {
+    file: "portal.webp",
+    h: 90,
+    y: -5,
+    bg: { snow: { file: "portal_snow.webp" } },
+  },
+  bridge: {
+    file: "bridge.webp",
+    bg: { snow: { file: "bridge_snow.webp" } },
+  },
+  tile_fire: {
+    file: "tile_fire.webp",
+    bg: { snow: { file: "tile_fire_snow.webp" } },
+  },
+  tile_water: {
+    file: "tile_water.webp",
+    bg: { snow: { file: "tile_water_snow.webp" } },
+  },
+  tile_earth: {
+    file: "tile_earth.webp",
+    bg: { snow: { file: "tile_earth_snow.webp" } },
+  },
+  tile_wind: {
+    file: "tile_wind.webp",
+    bg: { snow: { file: "tile_wind_snow.webp" } },
+  },
+  tile_none: {
+    file: "tile_none.webp",
+    bg: { snow: { file: "tile_none_snow.webp" } },
+  },
+  tile_multi: {
+    file: "tile_multi.webp",
+    bg: { snow: { file: "tile_multi_snow.webp" } },
+  },
+  tile_adaptive: {
+    file: "tile_adaptive.webp",
+    bg: { snow: { file: "tile_adaptive_snow.webp" } },
+  },
 });
