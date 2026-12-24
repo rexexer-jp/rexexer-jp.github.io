@@ -42,4 +42,6 @@ KARUDO_IMAGES("earth", {
     "e_deku": { "main": "e_deku_main.webp", "brd": "figure/e_deku_256x256.gif", h:80 },//踊る木偶
     "e_silvercoin": { "main": "e_silvercoin_main.webp", "brd" : "figure/e_silvercoin_256x256.gif", h:40 },//銀色の硬貨
     "e_carbuncle": { "main": "e_carbuncle_main.webp", "brd" : "figure/e_carbuncle_256x256.gif",h:80 },//星珠の霊獣
+    "e_kudzu": { "main": "e_kudzu_main.webp", "brd": "figure/e_kudzu_256x256.gif" },//繁茂願う葛人
+    "e_sakuya": { "main": "e_sakuya_main.webp", "brd": "figure/e_sakuya_256x256.gif" },//咲き継ぐ花守
 });

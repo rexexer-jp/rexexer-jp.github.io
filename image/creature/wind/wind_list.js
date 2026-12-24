@@ -42,4 +42,7 @@ KARUDO_IMAGES("wind", {
     "a_locust": { "main": "a_locust_main.webp", "brd" : "figure/a_locust_256x256.gif",h:80 },//羽ばたきの大蝗
     "a_leopard": { "main": "a_leopard_main.webp", "brd" : "figure/a_leopard_256x256.gif", h:90 },//雲間の大豹
     "a_shocker": { "main": "a_shocker_main.webp", "brd" : "figure/a_shocker_256x256.gif" },//電撃使い
+    "a_kirin": { "main": "a_kirin_main.webp", "brd": "figure/a_kirin_256x256.gif" },//慟哭麒麟
+    "a_swordmaiden": { "main": "a_swordmaiden_main.webp", "brd": "figure/a_swordmaiden_256x256.gif" },//勇ましき剣姫
+    "a_goldmaiden": { "main": "a_goldmaiden_main.webp", "brd": "figure/a_goldmaiden_256x256.gif" },//鎧纏いたる黄金姫
 });

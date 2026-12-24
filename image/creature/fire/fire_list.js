@@ -18,7 +18,7 @@ KARUDO_IMAGES("fire", {
     "f_lion" : { "main" : "f_lion_main.webp", "brd" : "figure/f_lion_256x256.gif", "bottom" : 20 },//赫灼の獅子
     "f_dancer" : { "main" : "f_dancer_main.webp", "brd" : "figure/f_dancer_256x256.gif" },//陽炎の踊り子
     "f_bard" : { "main" : "f_bard_main.webp", "brd" : "figure/f_bard_256x256.gif" },//流浪の吟遊詩人
-    "f_imp" : { "main" : "f_imp_main.webp","brd" : "figure/f_imp_256x256.gif", "h" : 80 },//ホムラ小鬼    
+    "f_imp" : { "main" : "f_imp_main.webp","brd" : "figure/f_imp_256x256.gif", "h" : 80 },//ホムラ小鬼
     "f_djinn" : { "main" : "f_djinn_main.webp", "brd" : "figure/f_djinn_256x256.gif" },//劫火の魔神
     "f_smith" : { "main" : "f_smith_main.webp", "brd" : "figure/f_smith_256x256.gif" },//槌音の鍛冶屋
     "f_executioner" : { "main" : "f_executioner_main.webp", "brd" : "figure/f_executioner_256x256.gif" },//業火の処刑人
@@ -42,6 +42,8 @@ KARUDO_IMAGES("fire", {
     "f_naginata": { "main": "f_naginata_main.webp", "brd": "figure/f_naginata_256x256.gif" },//火輪の薙刀使い
     "f_firerat": { "main": "f_firerat_main.webp", "brd": "figure/f_firerat_256x256.gif" },//炎毛の火鼠
     "f_emberape": { "main": "f_emberape_main.webp", "brd": "figure/f_emberape_256x256.gif" },//熾火の大猿
-    "f_lamia": { "main": "f_lamia_main.webp", "brd": "figure/f_lamia_256x256.gif" },//炎鱗の蛇女    
+    "f_lamia": { "main": "f_lamia_main.webp", "brd": "figure/f_lamia_256x256.gif" },//炎鱗の蛇女
     "f_wildhorse": { "main": "f_wildhorse_main.webp", "brd": "figure/f_wildhorse_256x256.gif" },//炎鬣の野馬
+    "f_gunner": { "main": "f_gunner_main.webp", "brd": "figure/f_gunner_256x256.gif" },//怨返しの魔銃士
+    "f_camazotz": { "main": "f_camazotz_main.webp", "brd": "figure/f_camazotz_256x256.gif" },//冥窟の首狩り
 });

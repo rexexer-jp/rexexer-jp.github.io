@@ -53,30 +53,30 @@ KARUDO_OBJECTS({
   },
   tile_fire: {
     file: "tile_fire.webp",
-    bg: { snow: { file: "tile_fire_snow.webp" } },
+    //bg: { snow: { file: "tile_fire_snow.webp" } },
   },
   tile_water: {
     file: "tile_water.webp",
-    bg: { snow: { file: "tile_water_snow.webp" } },
+    //bg: { snow: { file: "tile_water_snow.webp" } },
   },
   tile_earth: {
     file: "tile_earth.webp",
-    bg: { snow: { file: "tile_earth_snow.webp" } },
+    //bg: { snow: { file: "tile_earth_snow.webp" } },
   },
   tile_wind: {
     file: "tile_wind.webp",
-    bg: { snow: { file: "tile_wind_snow.webp" } },
+    //bg: { snow: { file: "tile_wind_snow.webp" } },
   },
   tile_none: {
     file: "tile_none.webp",
-    bg: { snow: { file: "tile_none_snow.webp" } },
+    //bg: { snow: { file: "tile_none_snow.webp" } },
   },
   tile_multi: {
     file: "tile_multi.webp",
-    bg: { snow: { file: "tile_multi_snow.webp" } },
+    //bg: { snow: { file: "tile_multi_snow.webp" } },
   },
   tile_adaptive: {
     file: "tile_adaptive.webp",
-    bg: { snow: { file: "tile_adaptive_snow.webp" } },
+    //bg: { snow: { file: "tile_adaptive_snow.webp" } },
   },
 });

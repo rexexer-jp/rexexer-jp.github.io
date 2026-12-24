@@ -43,4 +43,6 @@ KARUDO_IMAGES("water", {
     "w_hippo": { "main": "w_hippo_main.webp", "brd": "figure/w_hippo_256x256.gif" },//大顎の河馬
     "w_eel": { "main": "w_eel_main.webp", "brd": "figure/w_eel_256x256.gif" },//電撃の大鰻
     "w_tiger": { "main": "w_tiger_main.webp", "brd": "figure/w_tiger_256x256.gif" },//水紋の大虎
+    "w_fandancer": { "main": "w_fandancer_main.webp", "brd": "figure/w_fandancer_256x256.gif" },//練達の鉄扇士
+    "w_apsaras": { "main": "w_apsaras_main.webp", "brd": "figure/w_apsaras_256x256.gif" },//触れ得ぬ天女
 });
