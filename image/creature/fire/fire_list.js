@@ -32,7 +32,7 @@ KARUDO_IMAGES("fire", {
     "f_chick" : { "main" : "f_chick_main.webp", "brd" : "figure/f_chick_256x256.gif" },//不死鳥の雛
     "f_scorpion" : { "main" : "f_scorpion_main.webp", "brd" : "figure/f_scorpion_256x256.gif" },//緋色の蠍
     "f_hound" : { "main" : "f_hound_main.webp", "brd" : "figure/f_hound_256x256.gif" },//溶岩の猟犬
-    "f_sentinel" : { "main" : "f_sentinel_main.webp", "brd" : "figure/f_sentinel_256x256.gif", "h" : 110 },//熔鉄の番兵
+    "f_sentinel" : { "main" : "f_sentinel_main.webp", "brd" : "figure/f_sentinel_256x256.gif" },//熔鉄の番兵
     "f_egg" : { "main" : "f_egg_main.webp", "brd" : "figure/f_egg_256x256.gif",h:80 },//残り火の卵
     "f_pillarflame": { "main": "f_pillarflame_main.webp", "brd": "figure/f_pillarflame_256x256.gif" },//祠焦がしの火柱
     "f_bonepriest": { "main": "f_bonepriest_main.webp", "brd": "figure/f_bonepriest_256x256.gif" },//竜骨の祈祷師
@@ -46,4 +46,7 @@ KARUDO_IMAGES("fire", {
     "f_wildhorse": { "main": "f_wildhorse_main.webp", "brd": "figure/f_wildhorse_256x256.gif" },//炎鬣の野馬
     "f_gunner": { "main": "f_gunner_main.webp", "brd": "figure/f_gunner_256x256.gif" },//怨返しの魔銃士
     "f_camazotz": { "main": "f_camazotz_main.webp", "brd": "figure/f_camazotz_256x256.gif" },//冥窟の首狩り
+    "f_wheel": { "main": "f_wheel_main.webp", "brd": "figure/f_wheel_256x256.gif"  },//憤怒する車輪
+    "f_kitsune": { "main": "f_kitsune_main.webp", "brd": "figure/f_kitsune_256x256.gif" },//九尾灯す妖狐
+    "f_mimic": { "main": "f_mimic_main.webp", "brd": "figure/f_mimic_256x256.gif" },//牙剥く宝箱
 });

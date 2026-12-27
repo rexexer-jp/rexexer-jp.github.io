@@ -26,7 +26,7 @@ KARUDO_IMAGES("water", {
     "w_leviathan" : { "main" : "w_leviathan_main.webp","brd" : "figure/w_leviathan_256x256.gif" },//波濤の覇竜
     "w_shark" : { "main" : "w_shark_main.webp", "brd" : "figure/w_shark_256x256.gif" },//毒刃の海賊
     "w_hexer" : { "main" : "w_hexer_main.webp","brd" : "figure/w_hexer_256x256.gif" },//深淵の呪術師
-    "w_icicle" : { "main" : "w_icicle_main.webp", "brd" : "figure/w_icicle_brd.gif" },//つらら撃ち
+    "w_icicle" : { "main" : "w_icicle_main.webp", "brd" : "figure/w_icicle_256x256.gif" },//つらら撃ち
     "w_burner" : { "main" : "w_burner_main.webp","brd" : "figure/w_burner_256x256.gif" },//札喰いの水魔
     "w_crone" : { "main" : "w_crone_main.webp","brd" : "figure/w_crone_256x256.gif" },//水晶の占い婆
     "w_mist" : { "main" : "w_mist_main.webp","brd" : "figure/w_mist_256x256.gif" },//霧の惑わし手
@@ -46,4 +46,6 @@ KARUDO_IMAGES("water", {
     "w_fandancer": { "main": "w_fandancer_main.webp", "brd": "figure/w_fandancer_256x256.gif" },//練達の鉄扇士
     "w_apsaras": { "main": "w_apsaras_main.webp", "brd": "figure/w_apsaras_256x256.gif" },//触れ得ぬ天女
     "w_miyuki": { "main": "w_miyuki_main.webp", "brd": "figure/w_miyuki_256x256.gif" },//深雪
+    "w_otter": { "main": "w_otter_main.webp", "brd": "figure/w_otter_256x256.gif" },//魚くわえる大川獺
+    "d_mermaid": { "main": "d_mermaid_main.webp", "brd" : "figure/d_mermaid_256x256.gif" },//潮風の人魚
 });

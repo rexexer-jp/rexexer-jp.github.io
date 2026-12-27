@@ -11,10 +11,10 @@ KARUDO_IMAGES("earth", {
     "e_dryad" : { "main" : "e_dryad_main.webp", "brd" : "figure/e_dryad_256x256.gif" },//根移りの樹精
     "e_wrath" : { "main" : "e_wrath_main.webp", "brd" : "figure/e_wrath_256x256.gif" },//怒れる地竜
     "e_statue" : { "main" : "e_statue_main.webp", "brd" : "figure/e_statue_256x256.gif" },//礎の守護像
-    "e_hermit" : { "main" : "e_hermit_main.webp", "brd" : "figure/e_hermit_256x256.gif", h:85},//岩穴の隠者
+    "e_hermit" : { "main" : "e_hermit_main.webp", "brd" : "figure/e_hermit_256x256.gif",mirrorMain:"Y",mirrorBrd:"Y", h:85},//岩穴の隠者
     "e_seal" : { "main" : "e_seal_main.webp", "brd" : "figure/e_seal_256x256.gif" },//岩砕きの穿孔兵
     "e_wildcat" : { "main" : "e_wildcat_main.webp", "brd" : "figure/e_wildcat_256x256.gif" },//忍び足の山猫
-    "e_sacred" : { "main" : "e_sacred_main.webp" , "brd" : "figure/e_sacred_256x256.gif" },//大地の聖獣
+    "e_sacred" : { "main" : "e_sacred_main.webp" , "brd" : "figure/e_sacred_256x256.gif", mirrorMain:"Y" },//大地の聖獣
     "e_rhino" : { "main" : "e_rhino_main.webp", "brd" : "figure/e_rhino_256x256.gif" },//鎧皮の犀
     "e_cerberus" : { "main" : "e_cerberus_main.webp", "brd" : "figure/e_cerberus_256x256.gif" },//双鞭の墓守
     "e_spider" : { "main" : "e_spider_main.webp", "brd" : "figure/e_spider_256x256.gif" },//鴆酒注ぐ女官
@@ -30,7 +30,7 @@ KARUDO_IMAGES("earth", {
     "e_lord" : { "main" : "e_lord_main.webp", "brd" : "figure/e_lord_256x256.gif" },//山脈の主
     "e_colossus" : { "main" : "e_colossus_main.webp", "brd" : "figure/e_colossus_256x256.gif" },//鉄巌の巨像
     "e_mole" : { "main" : "e_mole_main.webp", "brd" : "figure/e_mole_256x256.gif" },//地底の掘り手
-    "e_golem" : { "main" : "e_golem_main.webp", "brd" : "figure/e_golem_256x256.gif", h:110, bottom:25 },//土くれゴーレム
+    "e_golem" : { "main" : "e_golem_main.webp", "brd" : "figure/e_golem_256x256.gif" },//土くれゴーレム
     "e_mandrake" : { "main" : "e_mandrake_main.webp", "brd" : "figure/e_mandrake_256x256.gif" },//悲鳴草
     "e_darkelf" : { "main" : "e_darkelf_main.webp", "brd" : "figure/e_darkelf_256x256.gif" },//冥森の森人
     "e_coati": { "main": "e_coati_main.webp", "brd": "figure/e_coati_256x256.gif" },//群れなす縞尾熊
@@ -41,8 +41,10 @@ KARUDO_IMAGES("earth", {
     "e_cleric": { "main": "e_cleric_main.webp", "brd": "figure/e_cleric_256x256.gif" },//鎚矛の僧兵
     "e_deku": { "main": "e_deku_main.webp", "brd": "figure/e_deku_256x256.gif", h:80 },//踊る木偶
     "e_silvercoin": { "main": "e_silvercoin_main.webp", "brd" : "figure/e_silvercoin_256x256.gif", h:40 },//銀色の硬貨
-    "e_carbuncle": { "main": "e_carbuncle_main.webp", "brd" : "figure/e_carbuncle_256x256.gif",h:80 },//星珠の霊獣
+    "e_carbuncle": { "main": "e_carbuncle_main.webp", "brd" : "figure/e_carbuncle_256x256.gif",h:80, mirrorMain:"Y" },//星珠の霊獣
     "e_kudzu": { "main": "e_kudzu_main.webp", "brd": "figure/e_kudzu_256x256.gif" },//繁茂願う葛人
     "e_sakuya": { "main": "e_sakuya_main.webp", "brd": "figure/e_sakuya_256x256.gif" },//咲き継ぐ花守
     "e_sage": { "main": "e_sage_main.webp", "brd": "figure/e_sage_256x256.gif" },//拒絶する剪定鋏
+    "e_werebear": { "main": "e_werebear_main.webp", "brd": "figure/e_werebear_256x256.gif" },//満月に猛る熊人
+    "e_cockatrice": { "main": "e_cockatrice_main.webp", "brd": "figure/e_cockatrice_256x256.gif" },//睨み縛る鶏蛇
 });
