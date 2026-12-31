@@ -40,12 +40,12 @@ KARUDO_IMAGES("water", {
     "w_tideking": { "main": "w_tideking_main.webp", "brd": "figure/w_tideking_256x256.gif" },//潮冠の王    
     "w_trident": { "main": "w_trident_main.webp", "brd": "figure/w_trident_256x256.gif" },//三叉戟の海兵
     "w_diver": { "main": "w_diver_main.webp", "brd": "figure/w_diver_256x256.gif" },//真鍮兜の潜水士
-    "w_hippo": { "main": "w_hippo_main.webp", "brd": "figure/w_hippo_256x256.gif" },//大顎の河馬
+    "w_hippo": { "main": "w_hippo_main.webp", "brd": "figure/w_hippo_256x256.gif", h:90, bottom : 25 },//大顎の河馬
     "w_eel": { "main": "w_eel_main.webp", "brd": "figure/w_eel_256x256.gif" },//電撃の大鰻
     "w_tiger": { "main": "w_tiger_main.webp", "brd": "figure/w_tiger_256x256.gif" },//水紋の大虎
     "w_fandancer": { "main": "w_fandancer_main.webp", "brd": "figure/w_fandancer_256x256.gif" },//練達の鉄扇士
     "w_apsaras": { "main": "w_apsaras_main.webp", "brd": "figure/w_apsaras_256x256.gif" },//触れ得ぬ天女
-    "w_miyuki": { "main": "w_miyuki_main.webp", "brd": "figure/w_miyuki_256x256.gif" },//深雪
+    "w_miyuki": { "main": "w_miyuki_main.webp", "brd": "figure/w_miyuki_256x256.gif", bottom : 20 },//深雪
     "w_otter": { "main": "w_otter_main.webp", "brd": "figure/w_otter_256x256.gif" },//魚くわえる大川獺
     "d_mermaid": { "main": "d_mermaid_main.webp", "brd" : "figure/d_mermaid_256x256.gif" },//潮風の人魚
 });
