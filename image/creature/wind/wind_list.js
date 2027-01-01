@@ -40,6 +40,7 @@ KARUDO_IMAGES("wind", {
     "a_harpy": { "main": "a_harpy_main.webp", "brd" : "figure/a_harpy_256x256.gif" },//鉤爪の翼女
     "a_griffin": { "main": "a_griffin_main.webp", "brd" : "figure/a_griffin_256x256.gif", },//雲裂きの鷲獅子
     "a_locust": { "main": "a_locust_main.webp", "brd" : "figure/a_locust_256x256.gif" },//羽ばたきの大蝗
+    "a_tengu": { "main": "a_tengu_main.webp", "brd" : "figure/a_tengu_256x256.gif" },//霹靂なる艶天狗
     "a_leopard": { "main": "a_leopard_main.webp", "brd" : "figure/a_leopard_256x256.gif", h:90 },//雲間の大豹
     "a_shocker": { "main": "a_shocker_main.webp", "brd" : "figure/a_shocker_256x256.gif" },//電撃使い
     "a_kirin": { "main": "a_kirin_main.webp", "brd": "figure/a_kirin_256x256.gif" },//慟哭麒麟
